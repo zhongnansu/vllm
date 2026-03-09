@@ -38,7 +38,6 @@ def test_traces(
         )
         prompts = ["This is a short prompt"]
         outputs = llm.generate(prompts, sampling_params=sampling_params)
-        print(f"test_traces outputs is : {outputs}")
 
         # Wait for the "llm_request" span to be exported.
         # The BatchSpanProcessor batches spans and exports them periodically,

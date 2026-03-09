@@ -155,7 +155,7 @@ class TestImageEmbedsValidation:
 
     def test_valid_sparse_tensor_accepted(self):
         """Baseline: Valid sparse tensors should load successfully."""
-        io_handler = AudioEmbeddingMediaIO()
+        io_handler = ImageEmbeddingMediaIO()
 
         valid_sparse = _create_valid_sparse_tensor()
         encoded = _encode_tensor(valid_sparse)
